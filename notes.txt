@@ -1,1 +1,2 @@
 Learning GitHub Day 1
+Learning Git Day 2
